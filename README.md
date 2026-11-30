@@ -21,3 +21,7 @@ start with a message naming the setting. `--log` takes `error`, `warn`, `info`, 
 `trace`; logs go to stderr and never contain message bodies.
 
 The wire protocol is in [docs/PROTOCOL.md](docs/PROTOCOL.md); you can also speak it with `nc`.
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE).
